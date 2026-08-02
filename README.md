@@ -1,8 +1,10 @@
-# Hi there
+# Hi there I'm Simon
 
 I'm a Master's student in **Automation and Control Engineering** with a strong interest in industrial software engineering, real-time data acquisition, control systems, and scientific computing.
 
-Currently, I work as a research assistant (HiWi) at the **Fraunhofer Institute for Industrial Mathematics (ITWM)**, where I develop software for industrial measurement systems and data acquisition pipelines.
+Currently, I work as a research assistant (HiWi) at the **Fraunhofer Institute for Industrial Mathematics (ITWM)**, where I develop software for industrial measurement systems and high-throughput data acquisition pipelines.
+
+📫 **How to reach me:** [E-Mail](hirschlersim@gmail.com)
 
 ---
 
@@ -19,13 +21,13 @@ My interests lie at the intersection of
 - Real-Time Visualization
 - Modern C++ and Python
 
-I enjoy designing complete software systems—from communicating with hardware and acquiring measurement data to processing signals and developing intuitive desktop applications for visualization and analysis.
+> I enjoy designing complete software systems from communicating with hardware and acquiring measurement data to processing signals and developing intuitive desktop applications for visualization and analysis.
 
 ---
 
 ## Current Learning Goals
 
-- Modern C++ (C++20)
+- Modern C++ (C++20/23 patterns)
 - ROS2
 - Distributed Systems
 - High-Performance Computing
